@@ -1,0 +1,9 @@
+{
+  "name": "sevokasi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Frontend assets for SEVokasi",
+  "scripts": {
+    "check": "node --check public/assets/app.js"
+  }
+}
